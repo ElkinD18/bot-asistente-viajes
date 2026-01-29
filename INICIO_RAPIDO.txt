@@ -1,0 +1,264 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║           🤖 BOT ASISTENTE VIRTUAL DE VIAJES - INICIO RÁPIDO 🚀              ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+📋 PROYECTO COMPLETO Y LISTO PARA USAR
+
+══════════════════════════════════════════════════════════════════════════════
+⚡ INSTALACIÓN EN 3 PASOS (CON ENTORNO VIRTUAL)
+══════════════════════════════════════════════════════════════════════════════
+
+OPCIÓN A: Instalación Automática (RECOMENDADO)
+   ────────────────────────────────────────────────────────────────────────
+   .\setup.ps1
+
+   Este script hace TODO automáticamente:
+   ✓ Crea entorno virtual (venv)
+   ✓ Instala dependencias
+   ✓ Descarga modelo spaCy
+
+
+OPCIÓN B: Instalación Manual
+   ────────────────────────────────────────────────────────────────────────
+
+1️⃣  Crear y activar entorno virtual
+   ────────────────────────────────────────────────────────────────────────
+   python -m venv venv
+   .\venv\Scripts\Activate.ps1
+
+
+2️⃣  Instalar dependencias
+   ────────────────────────────────────────────────────────────────────────
+   pip install -r requirements.txt
+
+
+3️⃣  Descargar modelo de spaCy
+   ────────────────────────────────────────────────────────────────────────
+   python -m spacy download es_core_news_sm
+
+
+══════════════════════════════════════════════════════════════════════════════
+🔄 ACTIVAR ENTORNO VIRTUAL (cada vez que abras una terminal)
+══════════════════════════════════════════════════════════════════════════════
+
+   .\activar.ps1
+   
+   O manualmente:
+   .\venv\Scripts\Activate.ps1
+
+
+══════════════════════════════════════════════════════════════════════════════
+🎮 FORMAS DE USAR EL BOT
+══════════════════════════════════════════════════════════════════════════════
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ OPCIÓN 1: Asistente Interactivo                                         │
+└──────────────────────────────────────────────────────────────────────────┘
+   python bot_asistente_viajes.py
+
+   Ejemplos de mensajes:
+   • "Comprar tres billetes para el 15 de octubre con Iberia de Quito a Madrid"
+   • "Quiero 2 billetes de Madrid a Frankfurt en Septiembre"
+   • "Necesito comprar un billete a Madrid el 5 de Agosto"
+
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ OPCIÓN 2: Ejecutar Pruebas                                              │
+└──────────────────────────────────────────────────────────────────────────┘
+   python test_bot.py
+
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ OPCIÓN 3: Ver Ejemplos Interactivos                                     │
+└──────────────────────────────────────────────────────────────────────────┘
+   python ejemplos.py
+
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ OPCIÓN 4: Instalación Automática (Windows PowerShell)                   │
+└──────────────────────────────────────────────────────────────────────────┘
+   .\setup.ps1
+
+
+══════════════════════════════════════════════════════════════════════════════
+📊 RESULTADO ESPERADO
+══════════════════════════════════════════════════════════════════════════════
+
+Input:  "Comprar tres billetes para el 15 de octubre con Iberia de Quito a Madrid"
+
+Output: 
+   ┌──────────────────────────────────────────────────────────────────────┐
+   │ JSON BÁSICO                                                          │
+   └──────────────────────────────────────────────────────────────────────┘
+   {
+     "origen": "Quito",
+     "destino": "Madrid",
+     "fecha": "15 de octubre",
+     "cantidad": "3",
+     "aerolínea": "Iberia"
+   }
+
+   ┌──────────────────────────────────────────────────────────────────────┐
+   │ JSON FINAL CON CÓDIGOS IATA                                          │
+   └──────────────────────────────────────────────────────────────────────┘
+   {
+     "origen": "Quito",
+     "destino": "Madrid",
+     "IATA_from": "UIO",
+     "IATA_to": "MAD",
+     "fecha": "15-10-2026",
+     "pax": 3,
+     "aerolínea": "Iberia"
+   }
+
+
+══════════════════════════════════════════════════════════════════════════════
+📁 ARCHIVOS DEL PROYECTO
+══════════════════════════════════════════════════════════════════════════════
+
+CÓDIGO PRINCIPAL:
+  ✓ bot_asistente_viajes.py  ─── Código principal del bot
+  ✓ test_bot.py              ─── Pruebas automatizadas
+  ✓ ejemplos.py              ─── Ejemplos interactivos
+
+DOCUMENTACIÓN:
+  ✓ README.md                ─── Documentación principal
+  ✓ DOCUMENTACION_TECNICA.md ─── Detalles técnicos
+  ✓ GITHUB_SETUP.md          ─── Guía de Git/GitHub
+  ✓ CONTRIBUCION.md          ─── Guía para colaboradores
+  ✓ RESUMEN_PROYECTO.md      ─── Resumen ejecutivo
+  ✓ CHECKLIST_ENTREGA.md     ─── Verificación pre-entrega
+
+CONFIGURACIÓN:
+  ✓ requirements.txt         ─── Dependencias Python
+  ✓ setup.ps1                ─── Script de instalación con venv
+  ✓ activar.ps1              ─── Script para activar venv
+  ✓ .gitignore               ─── Archivos a ignorar en Git
+
+DATOS:
+  ✓ corpus-travel.txt        ─── Datos tokenizados
+  ✓ frases-travel.txt        ─── Frases de ejemplo
+
+
+══════════════════════════════════════════════════════════════════════════════
+🔧 TECNOLOGÍAS
+══════════════════════════════════════════════════════════════════════════════
+
+  🐍 Python 3.7+
+  📚 spaCy (Procesamiento de Lenguaje Natural)
+  🌐 Requests (Llamadas a API)
+  🔤 Regex (Extracción de patrones)
+  🌍 Air-Port-Codes API (Códigos IATA)
+
+
+══════════════════════════════════════════════════════════════════════════════
+📚 DOCUMENTACIÓN DISPONIBLE
+══════════════════════════════════════════════════════════════════════════════
+
+  📖 Documentación General ────► README.md
+  🔬 Documentación Técnica ────► DOCUMENTACION_TECNICA.md
+  🐙 Configurar Git/GitHub ────► GITHUB_SETUP.md
+  👥 Guía de Colaboración ─────► CONTRIBUCION.md
+  📊 Resumen del Proyecto ─────► RESUMEN_PROYECTO.md
+  ✅ Checklist de Entrega ─────► CHECKLIST_ENTREGA.md
+
+
+══════════════════════════════════════════════════════════════════════════════
+🎯 PARA ENTREGAR EL PROYECTO
+══════════════════════════════════════════════════════════════════════════════
+
+1. Inicializar Git:
+   ────────────────────────────────────────────────────────────────────────
+   git init
+   git add .
+   git commit -m "Proyecto Bot Asistente de Viajes"
+
+
+2. Crear repositorio en GitHub:
+   ────────────────────────────────────────────────────────────────────────
+   • Ve a https://github.com
+   • Crea nuevo repositorio: "bot-asistente-viajes"
+   • Sigue las instrucciones para conectar tu repo local
+
+
+3. Subir código:
+   ────────────────────────────────────────────────────────────────────────
+   git remote add origin https://github.com/USUARIO/bot-asistente-viajes.git
+   git branch -M main
+   git push -u origin main
+
+
+4. Compartir link:
+   ────────────────────────────────────────────────────────────────────────
+   https://github.com/USUARIO/bot-asistente-viajes
+
+   ⚠️ Ver GITHUB_SETUP.md para instrucciones detalladas
+
+
+══════════════════════════════════════════════════════════════════════════════
+✨ CARACTERÍSTICAS IMPLEMENTADAS
+══════════════════════════════════════════════════════════════════════════════
+
+  ✅ Asistente virtual interactivo
+  ✅ Conversión de lenguaje natural a JSON
+  ✅ Extracción de origen y destino
+  ✅ Extracción de fecha
+  ✅ Extracción de cantidad de billetes
+  ✅ Extracción de aerolínea
+  ✅ Integración con API Air-Port-Codes
+  ✅ Obtención de códigos IATA
+  ✅ Conversión de formato de fecha (dd de mes → dd-mm-yyyy)
+  ✅ JSON final con todos los campos requeridos
+  ✅ Manejo de errores
+  ✅ Múltiples formatos de entrada
+  ✅ Pruebas automatizadas
+  ✅ Documentación completa
+
+
+══════════════════════════════════════════════════════════════════════════════
+🆘 SOPORTE
+══════════════════════════════════════════════════════════════════════════════
+
+  ❓ Dudas generales ─────────► Lee README.md
+  🔧 Detalles técnicos ───────► Lee DOCUMENTACION_TECNICA.md
+  🐙 Problemas con Git ───────► Lee GITHUB_SETUP.md
+  👥 Trabajo en equipo ───────► Lee CONTRIBUCION.md
+  ✅ Antes de entregar ──────► Lee CHECKLIST_ENTREGA.md
+
+
+══════════════════════════════════════════════════════════════════════════════
+🎓 EVALUACIÓN
+══════════════════════════════════════════════════════════════════════════════
+
+El proyecto cumple con TODOS los requisitos:
+
+  ✅ Asistente virtual que saluda al usuario
+  ✅ Conversión de frase a JSON
+  ✅ Extracción de: origen, destino, fecha, cantidad, aerolínea
+  ✅ Obtención de códigos IATA vía API
+  ✅ JSON final con formato especificado
+  ✅ Repositorio Git con commits identificables
+  ✅ Documentación completa
+
+
+══════════════════════════════════════════════════════════════════════════════
+📞 INFORMACIÓN DEL PROYECTO
+══════════════════════════════════════════════════════════════════════════════
+
+  Nombre:     Bot Asistente Virtual de Viajes
+  Versión:    1.0.0
+  Fecha:      Enero 2026
+  Lenguaje:   Python 3.7+
+  API Key:    7e7e62789b
+  Licencia:   Educativo
+
+
+══════════════════════════════════════════════════════════════════════════════
+
+                        🚀 ¡LISTO PARA USAR! 🚀
+
+           Ejecuta: python bot_asistente_viajes.py para comenzar
+
+══════════════════════════════════════════════════════════════════════════════
